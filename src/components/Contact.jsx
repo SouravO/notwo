@@ -34,17 +34,17 @@ export default function Contact() {
           </p>
 
           <div className="mt-10 max-w-md border-t border-[#1C1C1A]/15">
-            <a href="mailto:hello@notwo.co" className="group flex items-center justify-between gap-4 border-b border-[#1C1C1A]/15 py-5 text-[#1C1C1A] transition-colors hover:text-[#16336F]">
+            <a href="mailto:helonotwo@gmail.com" className="group flex items-center justify-between gap-4 border-b border-[#1C1C1A]/15 py-5 text-[#1C1C1A] transition-colors hover:text-[#16336F]">
               <span>
                 <span className="mb-1 block text-[10px] uppercase tracking-[0.24em] text-[#1C1C1A]/45">Email</span>
-                <span className="text-sm sm:text-base">hello@notwo.co</span>
+                <span className="text-sm sm:text-base">helonotwo@gmail.com</span>
               </span>
               <span aria-hidden="true" className="text-lg text-[#16336F] transition-transform group-hover:translate-x-1">↗</span>
             </a>
             <a href="tel:+14155550142" className="group flex items-center justify-between gap-4 border-b border-[#1C1C1A]/15 py-5 text-[#1C1C1A] transition-colors hover:text-[#16336F]">
               <span>
                 <span className="mb-1 block text-[10px] uppercase tracking-[0.24em] text-[#1C1C1A]/45">Call</span>
-                <span className="text-sm sm:text-base">+1 (415) 555-0142</span>
+                <span className="text-sm sm:text-base">8129957753</span>
               </span>
               <span aria-hidden="true" className="text-lg text-[#16336F] transition-transform group-hover:translate-x-1">↗</span>
             </a>

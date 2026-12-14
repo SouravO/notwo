@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
 
-const PROMO_BANNERS = ['/pdtbanner1.png', '/pdtbanner2.png'];
+const PROMO_BANNERS = ['/pdtbanner1-v2.png', '/pdtbanner2-v2.png'];
 
 export default function PromoBannerCarousel() {
   const [activeBanner, setActiveBanner] = useState(0);
