@@ -14,7 +14,7 @@ if (typeof window !== "undefined") {
 const STORY_BLOCKS = [
   {
     id: "brand-story-title",
-    image: "/sideimg.png?v=77b3edad23bc2d59",
+    image: "/sideimg.png?v=20261214b",
     alt: "NO TWO skincare collection arranged on a minimal surface",
     reverse: false,
     lead: "Because no two",
@@ -27,7 +27,7 @@ const STORY_BLOCKS = [
   },
   {
     id: "brand-story-ritual-title",
-    image: "/sideimg1.png",
+    image: "/sideimg1.png?v=20261214b",
     alt: "NO TWO skincare ritual styled with a calm, minimal feel",
     reverse: true,
     lead: "A routine that",
@@ -40,7 +40,7 @@ const STORY_BLOCKS = [
   },
   {
     id: "brand-story-formula-title",
-    image: "/brand.png",
+    image: "/brand-v2.png",
     alt: "Model holding a NO TWO soothing face toner",
     reverse: false,
     lead: "Skincare, made",

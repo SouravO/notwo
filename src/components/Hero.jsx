@@ -6,10 +6,11 @@ import gsap from "gsap";
 import HydraCreamImg from "@/app/assets/HydraCream.png";
 import PurityGelImg from "@/app/assets/PurityGel.png";
 import RadianceSerumImg from "@/app/assets/RadianceSerum.png";
+import CalmElixirImg from "@/app/assets/calm-elixir.png";
 
 // FIXED PRODUCT DATA
 const PRODUCTS = [
-  ["HYDRA CREAM", HydraCreamImg],
+  ["CALM ELIXIR", CalmElixirImg],
   ["PURITY GEL", PurityGelImg],
   ["RADIANCE SERUM", RadianceSerumImg],
   ["HYDRA CREAM", HydraCreamImg],

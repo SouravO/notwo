@@ -38,6 +38,9 @@ const nextConfig = {
         pathname: "/brand.png",
       },
       {
+        pathname: "/brand-v2.png",
+      },
+      {
         pathname: "/logo.png",
       },
       {
