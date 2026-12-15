@@ -34,7 +34,7 @@ export default function VideoFeedback() {
           id="feedback-title"
           className="mb-8 px-5 text-center font-display text-3xl font-medium tracking-wide text-[#f2f5f7] sm:mb-12 sm:text-4xl lg:text-4xl"
         >
-          Real stories. Real routines.
+          Real saaatories. Real routines.
         </h2>
 
         <div
